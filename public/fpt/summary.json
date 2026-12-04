@@ -1,20 +1,16 @@
 {
-  "source_session": "2026-12-03",
-  "updated_at": "2026-12-03T11:57:54.725617+00:00",
-  "last_close": 45600.0,
-  "change": 500.0,
-  "change_percent": 1.1086474501108647,
+  "source_session": "2026-12-04",
+  "updated_at": "2026-12-04T18:17:48.760199+00:00",
+  "last_close": 46800.0,
+  "change": 1200.0,
+  "change_percent": 2.631578947368421,
   "forecast": {
-    "target_session": "2026-12-04",
-    "issued_at": "2026-12-03T11:57:54.725617+00:00",
-    "expires_at": "2026-12-04T08:00:00+00:00",
+    "target_session": "2026-12-07",
+    "issued_at": "2026-12-04T18:17:48.760199+00:00",
+    "expires_at": "2026-12-07T08:00:00+00:00",
     "direction": "not_up"
   },
   "history": [
-    {
-      "date": "2026-09-10",
-      "close": 74500.0
-    },
     {
       "date": "2026-09-11",
       "close": 72700.0
@@ -250,11 +246,15 @@
     {
       "date": "2026-12-03",
       "close": 45600.0
+    },
+    {
+      "date": "2026-12-04",
+      "close": 46800.0
     }
   ],
   "performance": {
     "correct": 22,
-    "incorrect": 6,
+    "incorrect": 7,
     "pending": 1,
     "unscorable": 0
   },
@@ -373,6 +373,10 @@
     },
     {
       "date": "2026-12-04",
+      "status": "incorrect"
+    },
+    {
+      "date": "2026-12-07",
       "status": "pending"
     }
   ]
